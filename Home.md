@@ -1,6 +1,6 @@
-__[Official Site](http://bcry.afcstudio.org)__
+__[Official Web Site](http://bcry.afcstudio.org)__
 
-__[Documentation](http://bcry.afcstudio.org/documents/)__
+__[Official Documentation](http://bcry.afcstudio.org/documents/)__
 
 
 ***
