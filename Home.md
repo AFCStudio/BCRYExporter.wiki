@@ -2,13 +2,22 @@
 
 BCRY Exporter is a fully content pipeline between Blender to CryEngine.
 
-**Code Guideline:** BCRY Exporter uses [PEP-8](https://www.python.org/dev/peps/pep-0008/) code convention.
+
+## Code Guideline
+
+BCRY Exporter uses [PEP-8](https://www.python.org/dev/peps/pep-0008/) code convention.
+
+We are targeting totally documented and comfortable content transfer.
 
 -----------------------------------------
+
+## Website and Documentation
 
 __[Official Web Site](http://bcry.afcstudio.org)__
 
 __[Official Documentation](http://bcry.afcstudio.org/documents/)__
+
+__[Official Youtube Channel](https://www.youtube.com/channel/UC94iNgbfEoLEjCWjfaNz0fw)__
 
 
 ***
