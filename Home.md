@@ -17,6 +17,8 @@ __[Official Documentation](http://bcry.afcstudio.org/documents/)__
 
 __[Official Youtube Channel](https://www.youtube.com/channel/UC94iNgbfEoLEjCWjfaNz0fw)__
 
+__[Cry Engine Forum](https://forum.cryengine.com/viewtopic.php?f=21&t=37)__
+
 
 ***
 
