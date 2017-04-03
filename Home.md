@@ -1,4 +1,4 @@
-Code Guideline: BCRY Exporter uses [PEP-8](https://www.python.org/dev/peps/pep-0008/) code convention.
+**Code Guideline:** BCRY Exporter uses [PEP-8](https://www.python.org/dev/peps/pep-0008/) code convention.
 
 __[Official Web Site](http://bcry.afcstudio.org)__
 
